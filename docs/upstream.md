@@ -21,7 +21,7 @@ Both trace back to [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wik
 RAFA changes for this bundle:
 
 - Frontmatter aligned with OpenCode skill conventions (`allowed-tools` inline list; Cursor-only tools removed).
-- Install target `~/.opencode/skills/opencode-writing/` via `scripts/install.sh`.
+- Install target `~/.agents/skills/` (shared by any agent) via `scripts/install.sh`.
 - Compatibility lint (`scripts/lint-opencode-compat.sh`) before publish.
 - Project rules elsewhere in the suite stay **`AGENTS.md` only**.
 

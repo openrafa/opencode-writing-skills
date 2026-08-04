@@ -21,7 +21,7 @@
 RAFA 在本 bundle 上的改动：
 
 - frontmatter 对齐 OpenCode skill 约定（`allowed-tools` 内联列表；去掉 Cursor 专属工具）。
-- 通过 `scripts/install.sh` 安装到 `~/.opencode/skills/opencode-writing/`。
+- 通过 `scripts/install.sh` 安装到 `~/.agents/skills/`（任意 agent 共享）。
 - 发布前跑兼容性 lint（`scripts/lint-opencode-compat.sh`）。
 - 套件内其它项目规则仍只用 **`AGENTS.md`**。
 

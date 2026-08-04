@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-TARGET="$HOME/.opencode/skills/opencode-writing"
+TARGET="$HOME/.agents/skills"
 DRY_RUN=0
 
 while [[ $# -gt 0 ]]; do
@@ -34,4 +34,4 @@ else
   cp -R "$ROOT_DIR/skills"/. "$TARGET"/
 fi
 
-echo "OpenCode writing skills installation complete. Target: $TARGET"
+echo "Writing skills installation complete. Target: $TARGET"
