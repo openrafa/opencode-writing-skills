@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-Skills for stripping AI writing patterns from English and Chinese text. Installed into `~/.agents/skills/` so any agent (OpenCode, pi, omp) can humanize drafts; no live credentials included.
+Skills for stripping AI writing patterns from English and Chinese text. Installed into `~/.agents/skills/` as the **common pack** so any default agent launch (OpenCode, pi, omp) can humanize drafts; no live credentials included. Wiki skills are a separate opt-in profile — see [skill profiles](https://github.com/openrafa/opencode-methodology/blob/main/docs/skill-profiles.md).
 
 **Suite hub:** [opencode-methodology](https://github.com/openrafa/opencode-methodology) → [Get started](https://github.com/openrafa/RAFA#get-started).
 

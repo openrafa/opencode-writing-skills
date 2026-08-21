@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-用于去除中英文 AI 写作痕迹的 skills。安装到 `~/.agents/skills/`，任何 agent（OpenCode、pi、omp）都能用来润色草稿；不附带 live 凭证。
+用于去除中英文 AI 写作痕迹的 skills。作为 **common 包**安装到 `~/.agents/skills/`，默认启动的 agent（OpenCode、pi、omp）都能用来润色草稿；不附带 live 凭证。Wiki skills 是另一套按需 profile — 见 [skill profiles](https://github.com/openrafa/opencode-methodology/blob/main/docs/skill-profiles.zh-CN.md)。
 
 **套件入口：** [opencode-methodology](https://github.com/openrafa/opencode-methodology) → [快速开始](https://github.com/openrafa/RAFA#get-started)。
 
