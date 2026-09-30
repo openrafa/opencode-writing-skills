@@ -21,6 +21,17 @@ RAFA 把这个 bundle 当作多工具方案的一层：上游 humanizer skills�
 
 ## 快速开始
 
+### 方式一 — skills CLI（任意 agent，支持 74+ 运行时）
+
+```bash
+npx skills add openrafa/opencode-writing-skills
+# → 符号链接到对应 agent 的 skill 目录（如 ~/.config/opencode/skills/）
+# 只装单个 skill：
+npx skills add openrafa/opencode-writing-skills --skill humanizer
+```
+
+### 方式二 — 克隆安装（RAFA common 包）
+
 1. 选择一个从 `~/.agents/skills/` 加载 skill 的 agent 运行时（OpenCode、pi、omp — 见[工具分层](https://github.com/openrafa/opencode-methodology/blob/main/docs/tool-layering.zh-CN.md)）。
 2. 克隆并安装：
 

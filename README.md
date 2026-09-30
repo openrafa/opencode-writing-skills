@@ -21,6 +21,17 @@ Full notes: [`docs/upstream.md`](docs/upstream.md) · [中文](docs/upstream.zh-
 
 ## Getting started
 
+### Option A — skills CLI (any agent, 74+ supported)
+
+```bash
+npx skills add openrafa/opencode-writing-skills
+# → symlinked into your agent's skill directory (e.g. ~/.config/opencode/skills/)
+# pick a single skill:
+npx skills add openrafa/opencode-writing-skills --skill humanizer
+```
+
+### Option B — clone and install (RAFA common pack)
+
 1. Pick an agent runtime that loads skills from `~/.agents/skills/` (OpenCode, pi, omp — see [tool layering](https://github.com/openrafa/opencode-methodology/blob/main/docs/tool-layering.md)).
 2. Clone and install:
 
